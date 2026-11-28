@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScout — Black Friday 2026 deal finder</title>
+<meta name="description" content="23 real Black Friday 2026 deals, checked by hand at Amazon, Best Buy and Walmart — sale price, usual price, discount and an honest verdict on each.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Black Friday 2026 &middot; checked by hand</p>
+    <h1>Deal<em>Scout</em></h1>
+    <p class="tagline">Real Black Friday deals, each one read at its store and scored honestly — a new low, a strong cut, or a routine sale. No inflated “was” prices, no placeholders.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="controls-inner">
+    <input type="search" id="search" placeholder="Search a product, e.g. AirPods…" aria-label="Search deals" autocomplete="off">
+    <select id="category" aria-label="Filter by category"></select>
+    <select id="store" aria-label="Filter by store"></select>
+    <select id="minOff" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="discount">Biggest discount first</option>
+      <option value="saving">Biggest saving ($) first</option>
+      <option value="price-asc">Lowest price first</option>
+      <option value="price-desc">Highest price first</option>
+    </select>
+    <span class="result-count" id="count"></span>
+  </div>
+</div>
+
+<p class="legend" aria-label="What the verdict badges mean">
+  <span><i class="dot dot-new-low"></i>NEW LOW — lowest price ever tracked</span>
+  <span><i class="dot dot-strong"></i>STRONG DEAL — a genuinely big cut</span>
+  <span><i class="dot dot-routine"></i>ROUTINE — a small cut, fine but not a steal</span>
+</p>
+
+<main class="grid" id="grid"></main>
+<p class="empty" id="empty" hidden>No deals match those filters. Try clearing the search or lowering the discount.</p>
+
+<footer class="footer">
+  <h2>How the prices were checked</h2>
+  <p id="checkedLine"></p>
+  <p>Each deal was read at its store or in a deals roundup that names the store (MacRumors, TechRadar, The Verge, CNN Underscored, 9to5Google, The Shortcut, Dealizard, ComicBook). The discount is always computed from the two prices shown, so the numbers add up. A “usual” price is the product’s list price, not a short-lived markup.</p>
+  <p>DealScout is an independent finder. It is not affiliated with Amazon, Best Buy, Walmart or Nintendo, and the store links open the store’s own search for the product. Prices move fast on Black Friday weekend — always check the store before you buy.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
